@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Парчиев Багаудин — Веб-разработка</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0d0b1a;
+            color: #e0d6ff;
+            font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 0 30px;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+            margin-bottom: 12px;
+            color: #c977ff;
+        }
+
+        .subtitle {
+            color: #a888ff;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            color: #b86bff;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #e0caff;
+        }
+
+        section {
+            margin: 35px 0;
+            padding: 20px 0;
+            border-bottom: 1px solid #25203b;
+        }
+
+        h2 {
+            color: #d199ff;
+            margin-bottom: 16px;
+            font-size: 1.7rem;
+        }
+
+        p {
+            margin-bottom: 14px;
+            color: #c5b8e5;
+        }
+
+        .highlight {
+            color: #e0b3ff;
+            font-weight: 600;
+        }
+
+        .project {
+            background: #141128;
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .quote {
+            font-style: italic;
+            color: #b095d9;
+            border-left: 3px solid #9a5cff;
+            padding-left: 16px;
+            margin-top: 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 0 20px;
+            color: #7a65b5;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Парчиев Багаудин</h1>
+            <div class="subtitle">Начинающий веб-разработчик</div>
+            <nav>
+                <a href="#about">Обо мне</a>
+                <a href="#projects">Проекты</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </header>
+
+        <main>
+            <section id="about">
+                <h2>Обо мне</h2>
+                <p>
+                    Привет! Меня зовут Багаудин, я учусь создавать сайты с нуля —
+                    пока только начал, но уже осваиваюсь в веб-разработке.
+                </p>
+                <p>
+                    Раньше думал, что программирование — это только для «гениев»,
+                    но оказалось, что главное — просто начать. Сейчас каждый день
+                    пишу код, ломаю макеты на HTML/CSS и учу основы JavaScript.
+                </p>
+                <p class="quote">
+                    «Сначала всё кажется невозможным… пока не сделаешь это впервые.»
+                </p>
+            </section>
+
+            <section id="projects">
+                <h2>Проекты</h2>
+                <p>Пока мои проекты простые, но в них — моя первая практика:</p>
+
+                <div class="project">
+                    <strong>Личная страница-визитка</strong><br>
+                    Мой первый сайт на HTML и CSS — без фреймворков, без JS.
+                    Просто чистая вёрстка, как учили. Да, я даже забыл про отступы в одном месте…
+                    но потом поправил!
+                </div>
+
+                <div class="project" style="margin-top: 16px;">
+                    <strong>Макет интернет-магазина (в Figma)</strong><br>
+                    Попробовал сверстать макет по готовому дизайну.
+                    Пока не адаптивный, но кнопки работают… ну, визуально 😅
+                </div>
+            </section>
+
+            <section id="contact">
+                <h2>Контакты</h2>
+                <p>
+                    Готов обмениваться опытом с другими новичками или слушать советы от опытных!
+                </p>
+                <p>Напиши мне: <span class="highlight">baga.parchiev@gmail.com</span></p>
+                <p>
+                    Или найди на
+                    <a href="https://github.com/ILLI-KILL" target="_blank" rel="noopener"
+                        style="color:#c977ff; text-decoration:underline;">
+                        GitHub
+                    </a> — там пока лишь макеты для себя, скоро будет больше проектов.
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            Проект для моего GitHub. Все права защищены 2025©.
+        </footer>
+    </div>
+</body>
+
+</html>
